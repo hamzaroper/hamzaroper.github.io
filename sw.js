@@ -2,7 +2,7 @@
    The page itself is always fetched from the network first, so a new deploy
    shows up the next time the app is opened. The cache only answers when the
    connection is down or slow. Bump VERSION on every deploy of the shell. */
-const VERSION = '2026-12-28.9'
+const VERSION = '2026-12-28.10'
 const SHELL_CACHE = `if-shell-${VERSION}`
 const SHELL = [
   '/',
